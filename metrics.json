@@ -1,0 +1,229 @@
+{
+ "rows_used": 2834,
+ "rows_skipped": 21,
+ "duplicates_removed": 1,
+ "categories": 50,
+ "accuracy": 0.7046577275935074,
+ "macro_f1": 0.7129232134279526,
+ "top3_accuracy": 0.8824982357092449,
+ "thresholds": {
+  "0.2": {
+   "share_answered": 0.7702893436838391,
+   "accuracy": 0.7851580393953276
+  },
+  "0.3": {
+   "share_answered": 0.6019760056457304,
+   "accuracy": 0.8423212192262602
+  },
+  "0.4": {
+   "share_answered": 0.4661256175017643,
+   "accuracy": 0.8902346707040121
+  },
+  "0.5": {
+   "share_answered": 0.3659139026111503,
+   "accuracy": 0.9180327868852459
+  }
+ },
+ "per_category": {
+  "ACCOUNTANT": {
+   "recall": 0.8813559322033898,
+   "resumes": 118
+  },
+  "AGRICULTURE": {
+   "recall": 0.3968253968253968,
+   "resumes": 63
+  },
+  "APPAREL": {
+   "recall": 0.422680412371134,
+   "resumes": 97
+  },
+  "AUTOMOBILE": {
+   "recall": 0.19444444444444445,
+   "resumes": 36
+  },
+  "AVIATION": {
+   "recall": 0.75,
+   "resumes": 116
+  },
+  "Advocate": {
+   "recall": 0.5859375,
+   "resumes": 128
+  },
+  "Arts": {
+   "recall": 0.3211009174311927,
+   "resumes": 109
+  },
+  "Automation Testing": {
+   "recall": 0.8571428571428571,
+   "resumes": 7
+  },
+  "BANKING": {
+   "recall": 0.6782608695652174,
+   "resumes": 115
+  },
+  "BPO": {
+   "recall": 0.09090909090909091,
+   "resumes": 22
+  },
+  "BUSINESS-DEVELOPMENT": {
+   "recall": 0.7563025210084033,
+   "resumes": 119
+  },
+  "Backend Developer": {
+   "recall": 1.0,
+   "resumes": 19
+  },
+  "Blockchain": {
+   "recall": 1.0,
+   "resumes": 5
+  },
+  "Business Analyst": {
+   "recall": 0.8333333333333334,
+   "resumes": 6
+  },
+  "CHEF": {
+   "recall": 0.7966101694915254,
+   "resumes": 118
+  },
+  "CONSTRUCTION": {
+   "recall": 0.8214285714285714,
+   "resumes": 112
+  },
+  "CONSULTANT": {
+   "recall": 0.3217391304347826,
+   "resumes": 115
+  },
+  "Civil Engineer": {
+   "recall": 0.5,
+   "resumes": 6
+  },
+  "Cloud Engineer": {
+   "recall": 1.0,
+   "resumes": 23
+  },
+  "DESIGNER": {
+   "recall": 0.8037383177570093,
+   "resumes": 107
+  },
+  "DIGITAL-MEDIA": {
+   "recall": 0.65625,
+   "resumes": 96
+  },
+  "Data Science": {
+   "recall": 1.0,
+   "resumes": 38
+  },
+  "Database": {
+   "recall": 0.9090909090909091,
+   "resumes": 11
+  },
+  "DevOps Engineer": {
+   "recall": 0.5714285714285714,
+   "resumes": 7
+  },
+  "DotNet Developer": {
+   "recall": 1.0,
+   "resumes": 7
+  },
+  "ENGINEERING": {
+   "recall": 0.8389830508474576,
+   "resumes": 118
+  },
+  "ETL Developer": {
+   "recall": 1.0,
+   "resumes": 5
+  },
+  "Electrical Engineering": {
+   "recall": 0.2,
+   "resumes": 5
+  },
+  "FINANCE": {
+   "recall": 0.6837606837606838,
+   "resumes": 117
+  },
+  "Frontend Developer": {
+   "recall": 1.0,
+   "resumes": 24
+  },
+  "Full Stack Developer": {
+   "recall": 1.0,
+   "resumes": 30
+  },
+  "HEALTHCARE": {
+   "recall": 0.6173913043478261,
+   "resumes": 115
+  },
+  "HR": {
+   "recall": 0.9083333333333333,
+   "resumes": 120
+  },
+  "Hadoop": {
+   "recall": 1.0,
+   "resumes": 7
+  },
+  "Health and fitness": {
+   "recall": 0.6422764227642277,
+   "resumes": 123
+  },
+  "INFORMATION-TECHNOLOGY": {
+   "recall": 0.875,
+   "resumes": 120
+  },
+  "Java Developer": {
+   "recall": 1.0,
+   "resumes": 13
+  },
+  "Machine Learning Engineer": {
+   "recall": 1.0,
+   "resumes": 18
+  },
+  "Mechanical Engineer": {
+   "recall": 0.6,
+   "resumes": 5
+  },
+  "Mobile App Developer (iOS/Android)": {
+   "recall": 1.0,
+   "resumes": 23
+  },
+  "Network Security Engineer": {
+   "recall": 0.8,
+   "resumes": 5
+  },
+  "Operations Manager": {
+   "recall": 0.0,
+   "resumes": 4
+  },
+  "PMO": {
+   "recall": 0.0,
+   "resumes": 3
+  },
+  "PUBLIC-RELATIONS": {
+   "recall": 0.8198198198198198,
+   "resumes": 111
+  },
+  "Python Developer": {
+   "recall": 1.0,
+   "resumes": 28
+  },
+  "SAP Developer": {
+   "recall": 0.5,
+   "resumes": 6
+  },
+  "Sales": {
+   "recall": 0.6694214876033058,
+   "resumes": 121
+  },
+  "TEACHER": {
+   "recall": 0.7941176470588235,
+   "resumes": 102
+  },
+  "Testing": {
+   "recall": 0.5714285714285714,
+   "resumes": 7
+  },
+  "Web Designing": {
+   "recall": 0.5,
+   "resumes": 4
+  }
+ }
+}
